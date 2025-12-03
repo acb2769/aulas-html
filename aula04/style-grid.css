@@ -12,7 +12,7 @@ body {
 main {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: center; 
     border: 5px solid rgb(68, 0, 255);
     flex-direction: column;
     height: 100vh;
@@ -24,13 +24,34 @@ main {
 section {
     display: grid;
     gap: 10px;
-    grid-template-columns: repeat(3, 50px);
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
     border: 1px solid red;
+    min-height: 350px;
+
+    grid-template-areas: 
+    "box-one box-one box-two box-two";
+
 }
 
 .box {
-    width: 30px;
-    height: 30px;
+    width: 100px;
     background-color: #c2c2c2;   
+}
+
+#box-one {
+grid-area: box-one;
+}
+
+#box-two {
+ grid-area: box-two;   
+}
+
+.green{
+    background-color: green;
+}
+
+.purple{
+    background-color: purple;
 }
 
