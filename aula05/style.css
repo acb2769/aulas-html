@@ -1,0 +1,82 @@
+*{ /* Reset box */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: #202020;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    border: 5px solid rgb(68, 0, 255);
+    flex-direction: column;
+    height: 100vh;
+    position: relative;
+     background-color: #c2c2c2;  
+   /* min-height: 100vh;
+   max-height: 200px; */
+
+}
+
+section {
+    display: flex;
+   
+     border-radius: 20px;
+    border: 1px solid red;
+    min-height: 350px;
+    height: 80vh;
+    width: 50vh;   
+    position: absolute;
+    box-shadow: 10px 10px 5px 0px grey;
+    /*    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(, 1fr); 
+    background-color: white;
+    gap: 30px;
+    grid-template-areas: 
+    "box-one box-one"
+    "box-one box-one"
+    "box-one box-one"
+    "box-one box-one"
+    "box-two box-two"
+    "box-two box-two"
+    ;*/
+
+}
+
+.box {
+    width: 100px;
+    background-color: #c2c2c2;   
+}
+
+#box-one {
+    position: absolute;
+    top: 0;
+    height: 60vh;
+    width: 50vh; 
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+/*grid-area: box-one;*/ 
+}
+
+#box-two {
+    position: absolute;
+     bottom: 0; 
+    border-bottom-left-radius: 20px;  
+     border-bottom-right-radius: 20px;  
+    height: 20vh;
+    width: 50vh; 
+/* grid-area: box-two;*/   
+}
+
+.white{
+    background-color: white;
+}
+
+.purple{
+    background-color: purple;
+}
